@@ -1,5 +1,18 @@
 # @emdash-cms/cloudflare
 
+## 0.35.0
+
+### Minor Changes
+
+- [#2439](https://github.com/emdash-cms/emdash/pull/2439) [`340743b`](https://github.com/emdash-cms/emdash/commit/340743b3e9f7e79f3755fe612901f7ec3fd8efc6) Thanks [@ascorbic](https://github.com/ascorbic)! - Adds deployment-managed D1 migrations through Cloudflare's authenticated REST API.
+
+- [#2439](https://github.com/emdash-cms/emdash/pull/2439) [`340743b`](https://github.com/emdash-cms/emdash/commit/340743b3e9f7e79f3755fe612901f7ec3fd8efc6) Thanks [@ascorbic](https://github.com/ascorbic)! - Adds deployment-managed migrations for PostgreSQL databases reached directly alongside a Hyperdrive deployment.
+
+### Patch Changes
+
+- Updated dependencies [[`0aa1bc8`](https://github.com/emdash-cms/emdash/commit/0aa1bc84a3a652b31ffb15cfd7c2d4b767b83e37), [`34336e1`](https://github.com/emdash-cms/emdash/commit/34336e1570fe2ddaf063b0a0363a9132cf823b8b), [`34336e1`](https://github.com/emdash-cms/emdash/commit/34336e1570fe2ddaf063b0a0363a9132cf823b8b), [`34336e1`](https://github.com/emdash-cms/emdash/commit/34336e1570fe2ddaf063b0a0363a9132cf823b8b), [`34336e1`](https://github.com/emdash-cms/emdash/commit/34336e1570fe2ddaf063b0a0363a9132cf823b8b)]:
+  - emdash@0.35.0
+
 ## 0.34.0
 
 ### Minor Changes
